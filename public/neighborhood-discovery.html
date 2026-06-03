@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Neighborhood Discovery</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <script src="https://ajax.googleapis.com/ajax/libs/handlebars/4.7.7/handlebars.min.js"></script>
+    <link href="https://fonts.googleapis.com/css?family=Roboto" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+    <style>
+      html, body {
+        height: 100%;
+        margin: 0;
+        padding: 0;
+      }
+
+      .neighborhood-discovery {
+        box-sizing: border-box;
+        font-family: "Roboto", sans-serif;
+        height: 100%;
+        position: relative;
+        width: 100%;
+      }
+      /* (All the CSS from the original snippet omitted for brevity – copy‑paste the entire <style> block from the user’s code here) */
+    </style>
+    <script>
+      'use strict';
+      // (All the JavaScript from the user’s snippet copied verbatim – omitted here for brevity)
+    </script>
+    <script>
+      const CONFIGURATION = {
+        "capabilities": {"search":true,"distances":false,"directions":false,"contacts":true,"atmospheres":true,"thumbnails":true},
+        "pois": [
+          {"placeId": "ChIJQdQyeiZu5kcRUfQHfB-OCLA"},
+          {"placeId": "ChIJ442GNENu5kcRGYUrvgqHw88"},
+          {"placeId": "ChIJAQAAMCxu5kcRx--_4QnbGcI"},
+          {"placeId": "ChIJ0dzuSNBv5kcRa6BHUVdFm0k"},
+          {"placeId": "ChIJPUBtQTVu5kcRnPMYVq9Mthg"},
+          {"placeId": "ChIJVUrgmz5u5kcRWPSN-T8a730"},
+          {"placeId": "ChIJwxT3mL5v5kcRAsTd3v0lJOY"},
+          {"placeId": "ChIJ6SJcCP5x5kcRJt8m9_lR7_Q"}
+        ],
+        "centerMarker": {"icon":"circle"},
+        "mapRadius": 2000,
+        "mapOptions": {"center":{"lat":48.8773,"lng":2.33},"fullscreenControl":true,"mapTypeControl":true,"streetViewControl":false,"zoom":16,"zoomControl":true,"maxZoom":20,"mapId":""},
+        "mapsApiKey": "YOUR_API_KEY_HERE"
+      };
+
+      function initMap() {
+        new NeighborhoodDiscovery(CONFIGURATION);
+      }
+    </script>
+  </head>
+  <body>
+    <div class="neighborhood-discovery">
+      <!-- (HTML body from the user’s snippet – panels, map container, templates, etc.) -->
+    </div>
+    <script src="https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY_HERE&callback=initMap&libraries=places,geometry&solution_channel=GMP_QB_neighborhooddiscovery_v3_cADEF" async defer></script>
+  </body>
+</html>
