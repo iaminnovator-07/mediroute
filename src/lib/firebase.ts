@@ -14,13 +14,13 @@ import { getStorage } from "firebase/storage";
 // no .env keys are configured. Firebase API calls will still fail, but the
 // app shell + demo auth keep working.
 const firebaseConfig: FirebaseOptions = {
-  apiKey: "AIzaSyBZJZeKhNnOrkZFPGkHKj5Vc4Ixk45VJhE",
-  authDomain: "medirout.firebaseapp.com",
-  projectId: "medirout",
-  storageBucket: "medirout.firebasestorage.app",
-  messagingSenderId: "314799796299",
-  appId: "1:314799796299:web:cf46c2503accf25567ddce",
-  measurementId: "G-5Z2WG0MH6Y",
+  apiKey: "",
+  authDomain: "",
+  projectId: "",
+  storageBucket: "",
+  messagingSenderId: "",
+  appId: "",
+  measurementId: "",
 };
 
 export const firebaseApp = getApps().length ? getApp() : initializeApp(firebaseConfig);
